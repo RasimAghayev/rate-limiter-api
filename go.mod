@@ -1,4 +1,4 @@
-﻿module rate-limiter-api
+module rate-limiter-api
 
 go 1.22
 
